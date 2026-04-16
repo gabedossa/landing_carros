@@ -5,22 +5,25 @@
   "scripts": {
     "build": "gulp build",
     "dev": "gulp watch",
-    "start": "gulp"
+    "start": "gulp",
+    "deploy": "npm run build && wrangler deploy",
+    "preview": "npm run build && wrangler dev"
   },
   "devDependencies": {
     "@types/gulp": "^4.0.17",
     "@types/node": "^20.0.0",
+    "browser-sync": "^2.29.3",
+    "del": "^6.1.1",
     "gulp": "^4.0.2",
+    "gulp-clean-css": "^4.3.0",
+    "gulp-htmlmin": "^5.0.1",
+    "gulp-rename": "^2.0.0",
     "gulp-sass": "^5.1.0",
+    "gulp-sourcemaps": "^3.0.0",
     "gulp-typescript": "^6.0.0-alpha.1",
     "gulp-uglify": "^3.0.2",
-    "gulp-clean-css": "^4.3.0",
-    "gulp-rename": "^2.0.0",
-    "gulp-sourcemaps": "^3.0.0",
-    "gulp-htmlmin": "^5.0.1",
     "sass": "^1.69.0",
     "typescript": "^5.3.0",
-    "del": "^6.1.1",
-    "browser-sync": "^2.29.3"
+    "wrangler": "^4.83.0"
   }
 }
