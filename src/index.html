@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="AutoTerra - Veículos e tratores de alto desempenho para trabalho e aventura" />
+  <title>AutoTerra | Carros & Tratores</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles/main.min.css" />
+</head>
+<body>
+
+  <!-- HEADER / NAV -->
+  <header class="header" id="header">
+    <div class="container header__inner">
+      <a href="#" class="header__logo">
+        <span class="header__logo-icon">&#9775;</span>
+        AutoTerra
+      </a>
+      <nav class="nav" id="nav">
+        <ul class="nav__list">
+          <li><a href="#hero" class="nav__link">Início</a></li>
+          <li><a href="#vehicles" class="nav__link">Veículos</a></li>
+          <li><a href="#tractors" class="nav__link">Tratores</a></li>
+          <li><a href="#features" class="nav__link">Diferenciais</a></li>
+          <li><a href="#contact" class="nav__link nav__link--cta">Contato</a></li>
+        </ul>
+      </nav>
+      <button class="nav__toggle" id="navToggle" aria-label="Abrir menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero" id="hero">
+    <div class="hero__overlay"></div>
+    <div class="container hero__content">
+      <p class="hero__subtitle">Potência que move o Brasil</p>
+      <h1 class="hero__title">Carros & Tratores<br/>de Alta Performance</h1>
+      <p class="hero__description">
+        De estradas asfaltadas a campos abertos — temos o veículo certo para cada desafio.
+        Qualidade, durabilidade e tecnologia de ponta.
+      </p>
+      <div class="hero__actions">
+        <a href="#vehicles" class="btn btn--primary">Ver Veículos</a>
+        <a href="#tractors" class="btn btn--outline">Ver Tratores</a>
+      </div>
+    </div>
+    <div class="hero__scroll-hint">
+      <span></span>
+    </div>
+  </section>
+
+  <!-- STATS STRIP -->
+  <section class="stats">
+    <div class="container stats__grid">
+      <div class="stats__item">
+        <span class="stats__number" data-target="1200">0</span>
+        <span class="stats__label">Unidades Vendidas</span>
+      </div>
+      <div class="stats__item">
+        <span class="stats__number" data-target="35">0</span>
+        <span class="stats__label">Anos de Experiência</span>
+      </div>
+      <div class="stats__item">
+        <span class="stats__number" data-target="98">0</span>
+        <span class="stats__label">% Satisfação</span>
+      </div>
+      <div class="stats__item">
+        <span class="stats__number" data-target="52">0</span>
+        <span class="stats__label">Concessionárias</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- VEHICLES -->
+  <section class="section vehicles" id="vehicles">
+    <div class="container">
+      <div class="section__header">
+        <span class="section__tag">Frota Urbana & Off-Road</span>
+        <h2 class="section__title">Nossos Veículos</h2>
+        <p class="section__subtitle">Encontre o carro ideal para o seu estilo de vida</p>
+      </div>
+      <div class="cards-grid">
+
+        <article class="card card--car">
+          <div class="card__image-wrap">
+            <div class="card__image card__image--suv"></div>
+            <span class="card__badge">Mais Vendido</span>
+          </div>
+          <div class="card__body">
+            <span class="card__category">SUV</span>
+            <h3 class="card__title">TerraMaster X7</h3>
+            <p class="card__desc">Motor 2.0 turbo, tração 4x4 inteligente, perfeito para cidade e aventuras off-road.</p>
+            <div class="card__specs">
+              <div class="spec"><span class="spec__icon">&#9889;</span><span>220 cv</span></div>
+              <div class="spec"><span class="spec__icon">&#9973;</span><span>0-100 em 7,8s</span></div>
+              <div class="spec"><span class="spec__icon">&#9881;</span><span>4x4 Full-time</span></div>
+            </div>
+            <div class="card__footer">
+              <span class="card__price">R$ 189.900</span>
+              <a href="#contact" class="btn btn--sm btn--primary">Saiba Mais</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card card--car">
+          <div class="card__image-wrap">
+            <div class="card__image card__image--pickup"></div>
+          </div>
+          <div class="card__body">
+            <span class="card__category">Pickup</span>
+            <h3 class="card__title">RanchForce 350</h3>
+            <p class="card__desc">Cabine dupla com motor diesel V6. Capacidade de carga 1.200 kg. Feita para trabalhar duro.</p>
+            <div class="card__specs">
+              <div class="spec"><span class="spec__icon">&#9889;</span><span>300 cv</span></div>
+              <div class="spec"><span class="spec__icon">&#128230;</span><span>1.200 kg</span></div>
+              <div class="spec"><span class="spec__icon">&#9973;</span><span>Diesel V6</span></div>
+            </div>
+            <div class="card__footer">
+              <span class="card__price">R$ 215.000</span>
+              <a href="#contact" class="btn btn--sm btn--primary">Saiba Mais</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card card--car">
+          <div class="card__image-wrap">
+            <div class="card__image card__image--sedan"></div>
+            <span class="card__badge card__badge--green">Elétrico</span>
+          </div>
+          <div class="card__body">
+            <span class="card__category">Sedã Elétrico</span>
+            <h3 class="card__title">EcoRun E5</h3>
+            <p class="card__desc">Zero emissões, 500 km de autonomia. Recarregamento rápido em 30 minutos.</p>
+            <div class="card__specs">
+              <div class="spec"><span class="spec__icon">&#9889;</span><span>180 cv</span></div>
+              <div class="spec"><span class="spec__icon">&#128267;</span><span>500 km</span></div>
+              <div class="spec"><span class="spec__icon">&#9651;</span><span>0 emissões</span></div>
+            </div>
+            <div class="card__footer">
+              <span class="card__price">R$ 164.990</span>
+              <a href="#contact" class="btn btn--sm btn--primary">Saiba Mais</a>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- TRACTORS -->
+  <section class="section tractors" id="tractors">
+    <div class="container">
+      <div class="section__header">
+        <span class="section__tag">Máquinas Agrícolas</span>
+        <h2 class="section__title">Nossa Linha de Tratores</h2>
+        <p class="section__subtitle">Tecnologia e robustez para maximizar sua produtividade no campo</p>
+      </div>
+      <div class="cards-grid">
+
+        <article class="card card--tractor">
+          <div class="card__image-wrap">
+            <div class="card__image card__image--tractor-compact"></div>
+            <span class="card__badge">Novo 2024</span>
+          </div>
+          <div class="card__body">
+            <span class="card__category">Compacto</span>
+            <h3 class="card__title">AgroField 75 C</h3>
+            <p class="card__desc">Ideal para pequenas e médias propriedades. Versátil, econômico e fácil de operar.</p>
+            <div class="card__specs">
+              <div class="spec"><span class="spec__icon">&#9889;</span><span>75 hp</span></div>
+              <div class="spec"><span class="spec__icon">&#9881;</span><span>4x4 TDA</span></div>
+              <div class="spec"><span class="spec__icon">&#11014;</span><span>2.800 kg</span></div>
+            </div>
+            <div class="card__footer">
+              <span class="card__price">R$ 148.000</span>
+              <a href="#contact" class="btn btn--sm btn--accent">Solicitar Orçamento</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card card--tractor">
+          <div class="card__image-wrap">
+            <div class="card__image card__image--tractor-mid"></div>
+            <span class="card__badge">Mais Vendido</span>
+          </div>
+          <div class="card__body">
+            <span class="card__category">Médio Porte</span>
+            <h3 class="card__title">AgroField 140 Pro</h3>
+            <p class="card__desc">Potência e precisão para lavouras exigentes. Cabine pressurizada com ar-condicionado.</p>
+            <div class="card__specs">
+              <div class="spec"><span class="spec__icon">&#9889;</span><span>140 hp</span></div>
+              <div class="spec"><span class="spec__icon">&#9881;</span><span>Câmbio 24x8</span></div>
+              <div class="spec"><span class="spec__icon">&#11014;</span><span>6.500 kg</span></div>
+            </div>
+            <div class="card__footer">
+              <span class="card__price">R$ 385.000</span>
+              <a href="#contact" class="btn btn--sm btn--accent">Solicitar Orçamento</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card card--tractor">
+          <div class="card__image-wrap">
+            <div class="card__image card__image--tractor-heavy"></div>
+          </div>
+          <div class="card__body">
+            <span class="card__category">Alta Potência</span>
+            <h3 class="card__title">TerraMax 320 ST</h3>
+            <p class="card__desc">O mais potente da linha. GPS integrado, piloto automático e telemetria em tempo real.</p>
+            <div class="card__specs">
+              <div class="spec"><span class="spec__icon">&#9889;</span><span>320 hp</span></div>
+              <div class="spec"><span class="spec__icon">&#128205;</span><span>GPS RTK</span></div>
+              <div class="spec"><span class="spec__icon">&#11014;</span><span>14.000 kg</span></div>
+            </div>
+            <div class="card__footer">
+              <span class="card__price">R$ 980.000</span>
+              <a href="#contact" class="btn btn--sm btn--accent">Solicitar Orçamento</a>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURES -->
+  <section class="section features" id="features">
+    <div class="container">
+      <div class="section__header">
+        <span class="section__tag">Por que nos escolher</span>
+        <h2 class="section__title">Nossos Diferenciais</h2>
+      </div>
+      <div class="features__grid">
+        <div class="feature-item">
+          <div class="feature-item__icon">&#128736;</div>
+          <h3 class="feature-item__title">Assistência Técnica 24h</h3>
+          <p class="feature-item__desc">Equipe especializada disponível a qualquer hora para manter sua operação funcionando.</p>
+        </div>
+        <div class="feature-item">
+          <div class="feature-item__icon">&#128176;</div>
+          <h3 class="feature-item__title">Financiamento Facilitado</h3>
+          <p class="feature-item__desc">Parcele em até 60x com as melhores taxas do mercado. Aprovação em 24 horas.</p>
+        </div>
+        <div class="feature-item">
+          <div class="feature-item__icon">&#128269;</div>
+          <h3 class="feature-item__title">Test Drive Grátis</h3>
+          <p class="feature-item__desc">Agende um test drive ou demonstração no campo sem compromisso.</p>
+        </div>
+        <div class="feature-item">
+          <div class="feature-item__icon">&#127942;</div>
+          <h3 class="feature-item__title">Garantia Estendida</h3>
+          <p class="feature-item__desc">Garantia de fábrica de 3 anos com opção de extensão para até 5 anos.</p>
+        </div>
+        <div class="feature-item">
+          <div class="feature-item__icon">&#9851;</div>
+          <h3 class="feature-item__title">Peças Originais</h3>
+          <p class="feature-item__desc">Estoque completo de peças originais e entrega expressa para todo o Brasil.</p>
+        </div>
+        <div class="feature-item">
+          <div class="feature-item__icon">&#127758;</div>
+          <h3 class="feature-item__title">Sustentabilidade</h3>
+          <p class="feature-item__desc">Linha de veículos eco-friendly e tratores com motores de baixa emissão Stage V.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA BANNER -->
+  <section class="cta-banner">
+    <div class="container cta-banner__inner">
+      <div class="cta-banner__text">
+        <h2 class="cta-banner__title">Pronto para dar o próximo passo?</h2>
+        <p class="cta-banner__desc">Fale com um de nossos especialistas e encontre a solução ideal para você.</p>
+      </div>
+      <a href="#contact" class="btn btn--primary btn--lg">Falar com Especialista</a>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="section contact" id="contact">
+    <div class="container contact__grid">
+      <div class="contact__info">
+        <span class="section__tag">Fale Conosco</span>
+        <h2 class="section__title">Entre em Contato</h2>
+        <p>Nossa equipe está pronta para ajudá-lo a escolher o veículo ou trator perfeito para suas necessidades.</p>
+        <ul class="contact__list">
+          <li><span>&#128222;</span> (11) 4000-0000</li>
+          <li><span>&#128140;</span> contato@autoterra.com.br</li>
+          <li><span>&#128205;</span> Av. Industrial, 1.500 — São Paulo, SP</li>
+          <li><span>&#128337;</span> Seg–Sex 8h–18h | Sáb 8h–13h</li>
+        </ul>
+      </div>
+      <form class="contact__form" id="contactForm" novalidate>
+        <div class="form-group">
+          <label for="name">Nome completo</label>
+          <input type="text" id="name" name="name" placeholder="Seu nome" required />
+          <span class="form-group__error" id="nameError"></span>
+        </div>
+        <div class="form-group">
+          <label for="email">E-mail</label>
+          <input type="email" id="email" name="email" placeholder="seu@email.com" required />
+          <span class="form-group__error" id="emailError"></span>
+        </div>
+        <div class="form-group">
+          <label for="phone">Telefone</label>
+          <input type="tel" id="phone" name="phone" placeholder="(00) 00000-0000" />
+        </div>
+        <div class="form-group">
+          <label for="interest">Interesse</label>
+          <select id="interest" name="interest">
+            <option value="">Selecione uma opção</option>
+            <option value="car">Veículo / Carro</option>
+            <option value="tractor">Trator / Máquina Agrícola</option>
+            <option value="financing">Financiamento</option>
+            <option value="service">Assistência Técnica</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="message">Mensagem</label>
+          <textarea id="message" name="message" placeholder="Como podemos ajudá-lo?" rows="4"></textarea>
+        </div>
+        <button type="submit" class="btn btn--primary btn--full">Enviar Mensagem</button>
+        <p class="form__success" id="formSuccess" hidden>Mensagem enviada! Em breve entraremos em contato.</p>
+      </form>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <span class="footer__logo">AutoTerra</span>
+        <p>Potência que move o Brasil desde 1989.</p>
+      </div>
+      <div class="footer__links">
+        <h4>Produtos</h4>
+        <ul>
+          <li><a href="#vehicles">Carros</a></li>
+          <li><a href="#tractors">Tratores</a></li>
+          <li><a href="#features">Diferenciais</a></li>
+        </ul>
+      </div>
+      <div class="footer__links">
+        <h4>Empresa</h4>
+        <ul>
+          <li><a href="#">Sobre Nós</a></li>
+          <li><a href="#">Concessionárias</a></li>
+          <li><a href="#">Trabalhe Conosco</a></li>
+        </ul>
+      </div>
+      <div class="footer__links">
+        <h4>Suporte</h4>
+        <ul>
+          <li><a href="#">Manual do Proprietário</a></li>
+          <li><a href="#">Agendamento</a></li>
+          <li><a href="#contact">Contato</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <div class="container">
+        <p>&copy; 2024 AutoTerra. Todos os direitos reservados.</p>
+      </div>
+    </div>
+  </footer>
+
+  <a href="#" class="back-to-top" id="backToTop" aria-label="Voltar ao topo">&#8679;</a>
+
+  <script src="scripts/main.min.js"></script>
+</body>
+</html>
